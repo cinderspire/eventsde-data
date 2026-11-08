@@ -1,0 +1,7 @@
+Event feed for the "Events in der Nähe" app.
+
+Contains data from:
+- OpenLigaDB (https://www.openligadb.de), licensed under the Open Database License (ODbL) 1.0. This feed is a derived database and is likewise available under the ODbL 1.0.
+- kulturdaten.berlin (https://kulturdaten.berlin), licensed under CC BY 3.0 DE.
+
+No warranty; dates and times can change, check the organiser.
